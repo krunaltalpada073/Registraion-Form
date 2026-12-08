@@ -1,0 +1,124 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #75dadd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Main Box */
+.container {
+    width: 650px;
+    display: flex;
+    background: white;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Left Side */
+.info {
+    width: 40%;
+    background: #3288b5;
+    color: white;
+    padding: 30px 25px;
+}
+
+.info h3 {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.info p {
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.info button {
+    background: white;
+    color: black;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+/* Right Side */
+.form {
+    width: 60%;
+    padding: 30px 25px;
+}
+
+.form h3 {
+    color: #3288b5;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    outline: none;
+    font-size: 12px;
+}
+
+/* First Name and Last Name */
+.name {
+    display: flex;
+    gap: 15px;
+}
+
+.name input {
+    width: 50%;
+}
+
+/* Terms and Conditions */
+.form .terms {
+    font-size: 11px;
+    margin-bottom: 15px;
+}
+
+.form .terms input {
+    width: auto;
+    margin-right: 5px;
+}
+
+/* Register Button */
+.form button {
+    background: #3288b5;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.form button:hover {
+    background: #246b91;
+}
+
+/* Mobile Design */
+@media (max-width: 600px) {
+
+    .container {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .info,
+    .form {
+        width: 100%;
+    }
+
+}
